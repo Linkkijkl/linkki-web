@@ -1,6 +1,6 @@
 +++
 title = "A href 1/26"
-date = "2026-01-01"
+date = "2026-12-30"
 tags = ["a href", "jäsenlehti"]
 authors = ["Eedi Suksi", "Juho Ropanen", "Jenna Tykkyläinen", "Oskari Lahtinen", "Alexander Goldhill", "Eemil Hukkanen", "Jenna Lilja", "Henri Forssten", ]
 summary = " "
